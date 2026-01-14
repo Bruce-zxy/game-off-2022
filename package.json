@@ -1,0 +1,25 @@
+{
+  "name": "game-off-2022",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "clean": "rm -rf docs",
+    "build": "npm run clean && tsc && vite build --base '/game-off-2022/' --outDir docs && cp -r static docs",
+    "build-itch": "tsc && vite build --base './' --outDir dist && cp -r static dist",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.7",
+    "typescript": "^4.6.4",
+    "vite": "^3.2.0"
+  },
+  "dependencies": {
+    "@dimforge/rapier2d": "0.9.0",
+    "@dimforge/rapier2d-compat": "0.9.0",
+    "gl-matrix": "^3.4.3",
+    "howler": "^2.2.3",
+    "regl": "^2.1.0"
+  }
+}
